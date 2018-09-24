@@ -1,1 +1,3 @@
-![Starfighter Gameplay](https://imgur.com/a/tjcP4jx)Welcome to the Starfighter wiki!
+Welcome to the Starfighter wiki!
+
+![Starfighter Gameplay](https://i.imgur.com/FYxSUUD.png)
